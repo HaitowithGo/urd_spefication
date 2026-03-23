@@ -18,100 +18,115 @@
 }
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--tx);font-family:var(--mono);font-size:14px;line-height:1.7;-webkit-font-smoothing:antialiased}
-
-.grain{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;opacity:.03;z-index:999;background-image:url(“data:image/svg+xml,%3Csvg viewBox=‘0 0 256 256’ xmlns=‘http://www.w3.org/2000/svg’%3E%3Cfilter id=‘n’%3E%3CfeTurbulence type=‘fractalNoise’ baseFrequency=‘0.9’ numOctaves=‘4’ stitchTiles=‘stitch’/%3E%3C/filter%3E%3Crect width=‘100%25’ height=‘100%25’ filter=‘url(%23n)’/%3E%3C/svg%3E”)}
-
+.grain{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;opacity:.03;z-index:999;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .container{max-width:960px;margin:0 auto;padding:0 32px}
-
-/* Hero */
 header{padding:120px 0 80px;position:relative;overflow:hidden}
-header::before{content:’’;position:absolute;top:-200px;right:-200px;width:600px;height:600px;background:radial-gradient(circle,rgba(200,164,78,0.06) 0%,transparent 70%);pointer-events:none}
-.tag{display:inline-block;padding:4px 12px;border:1px solid var(–ac3);color:var(–ac);font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-bottom:24px;opacity:0;animation:fadeIn .6s .2s forwards}
-h1{font-family:var(–serif);font-size:clamp(48px,7vw,80px);font-weight:400;line-height:1.05;letter-spacing:-1px;color:var(–tx);margin-bottom:16px;opacity:0;animation:fadeIn .6s .3s forwards}
-h1 em{font-style:italic;color:var(–ac)}
-.subtitle{font-size:15px;color:var(–tx2);max-width:600px;line-height:1.8;opacity:0;animation:fadeIn .6s .5s forwards}
-
-/* Section */
+header::before{content:'';position:absolute;top:-200px;right:-200px;width:600px;height:600px;background:radial-gradient(circle,rgba(200,164,78,0.06) 0%,transparent 70%);pointer-events:none}
+.tag{display:inline-block;padding:4px 12px;border:1px solid var(--ac3);color:var(--ac);font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-bottom:24px;opacity:0;animation:fadeIn .6s .2s forwards}
+h1{font-family:var(--serif);font-size:clamp(48px,7vw,80px);font-weight:400;line-height:1.05;letter-spacing:-1px;color:var(--tx);margin-bottom:16px;opacity:0;animation:fadeIn .6s .3s forwards}
+h1 em{font-style:italic;color:var(--ac)}
+.subtitle{font-size:15px;color:var(--tx2);max-width:600px;line-height:1.8;opacity:0;animation:fadeIn .6s .5s forwards}
 section{padding:64px 0;border-top:1px solid rgba(255,255,255,0.04)}
-h2{font-family:var(–serif);font-size:32px;font-weight:400;color:var(–tx);margin-bottom:8px}
-h2 span{color:var(–ac)}
-.section-sub{font-size:12px;color:var(–tx3);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:40px}
-h3{font-size:13px;color:var(–ac);letter-spacing:1px;text-transform:uppercase;margin-bottom:16px;margin-top:40px}
-
-/* Stat grid */
+h2{font-family:var(--serif);font-size:32px;font-weight:400;color:var(--tx);margin-bottom:8px}
+h2 span{color:var(--ac)}
+.section-sub{font-size:12px;color:var(--tx3);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:40px}
+h3{font-size:13px;color:var(--ac);letter-spacing:1px;text-transform:uppercase;margin-bottom:16px;margin-top:40px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.05);margin:32px 0}
-.stat{background:var(–bg);padding:28px 24px}
-.stat-val{font-size:28px;font-weight:700;color:var(–ac2);font-family:var(–mono)}
-.stat-label{font-size:11px;color:var(–tx3);margin-top:6px;letter-spacing:0.5px}
-
-/* Architecture diagram */
-.arch{margin:40px 0;padding:32px;background:var(–bg2);border:1px solid rgba(255,255,255,0.05);border-radius:2px;overflow-x:auto}
-.arch pre{font-family:var(–mono);font-size:12px;line-height:1.6;color:var(–tx2);white-space:pre}
-.arch pre .hl{color:var(–ac)}
-.arch pre .cm{color:var(–tx3)}
-.arch pre .gr{color:var(–green)}
-.arch pre .bl{color:var(–blue)}
-.arch pre .rd{color:var(–red)}
-
-/* Component table */
+.stat{background:var(--bg);padding:28px 24px}
+.stat-val{font-size:28px;font-weight:700;color:var(--ac2);font-family:var(--mono)}
+.stat-label{font-size:11px;color:var(--tx3);margin-top:6px;letter-spacing:0.5px}
+.arch{margin:40px 0;padding:32px;background:var(--bg2);border:1px solid rgba(255,255,255,0.05);border-radius:2px;overflow-x:auto}
+.arch pre{font-family:var(--mono);font-size:12px;line-height:1.6;color:var(--tx2);white-space:pre}
+.arch pre .hl{color:var(--ac)}
+.arch pre .cm{color:var(--tx3)}
+.arch pre .gr{color:var(--green)}
+.arch pre .bl{color:var(--blue)}
+.arch pre .rd{color:var(--red)}
 table{width:100%;border-collapse:collapse;margin:24px 0;font-size:13px}
-th{text-align:left;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,0.08);color:var(–tx3);font-size:11px;letter-spacing:1px;text-transform:uppercase;font-weight:400}
-td{padding:12px 16px;border-bottom:1px solid rgba(255,255,255,0.03);color:var(–tx2)}
-td:first-child{color:var(–tx);font-weight:500}
+th{text-align:left;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,0.08);color:var(--tx3);font-size:11px;letter-spacing:1px;text-transform:uppercase;font-weight:400}
+td{padding:12px 16px;border-bottom:1px solid rgba(255,255,255,0.03);color:var(--tx2)}
+td:first-child{color:var(--tx);font-weight:500}
 tr:hover td{background:rgba(200,164,78,0.02)}
-.num{font-variant-numeric:tabular-nums;text-align:right;color:var(–ac)}
-
-/* Axiom blocks */
+.num{font-variant-numeric:tabular-nums;text-align:right;color:var(--ac)}
 .axioms{display:grid;gap:2px;margin:32px 0}
-.axiom{display:grid;grid-template-columns:48px 1fr;background:var(–bg2);border-left:2px solid var(–ac3)}
-.axiom-n{padding:20px 0;text-align:center;font-size:20px;font-family:var(–serif);color:var(–ac);font-style:italic}
+.axiom{display:grid;grid-template-columns:48px 1fr;background:var(--bg2);border-left:2px solid var(--ac3)}
+.axiom-n{padding:20px 0;text-align:center;font-size:20px;font-family:var(--serif);color:var(--ac);font-style:italic}
 .axiom-body{padding:16px 20px}
-.axiom-title{font-size:13px;font-weight:500;color:var(–tx);margin-bottom:4px}
-.axiom-desc{font-size:12px;color:var(–tx3);line-height:1.6}
-
-/* Pipeline */
+.axiom-title{font-size:13px;font-weight:500;color:var(--tx);margin-bottom:4px}
+.axiom-desc{font-size:12px;color:var(--tx3);line-height:1.6}
 .pipeline{display:flex;flex-direction:column;gap:2px;margin:32px 0}
-.pipe-step{display:grid;grid-template-columns:120px 1fr 100px;background:var(–bg2);padding:16px 20px;align-items:center;border-left:3px solid var(–bg3);transition:border-color .2s}
-.pipe-step:hover{border-left-color:var(–ac)}
-.pipe-name{font-weight:500;color:var(–tx)}
-.pipe-desc{font-size:12px;color:var(–tx3)}
-.pipe-size{text-align:right;font-size:13px;color:var(–ac);font-variant-numeric:tabular-nums}
-.pipe-arrow{text-align:center;color:var(–tx3);font-size:11px;padding:4px 0}
-
-/* Comparison */
+.pipe-step{display:grid;grid-template-columns:120px 1fr 100px;background:var(--bg2);padding:16px 20px;align-items:center;border-left:3px solid var(--bg3);transition:border-color .2s}
+.pipe-step:hover{border-left-color:var(--ac)}
+.pipe-name{font-weight:500;color:var(--tx)}
+.pipe-desc{font-size:12px;color:var(--tx3)}
+.pipe-size{text-align:right;font-size:13px;color:var(--ac);font-variant-numeric:tabular-nums}
+.pipe-arrow{text-align:center;color:var(--tx3);font-size:11px;padding:4px 0}
 .cmp{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:1px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.05);margin:32px 0;font-size:12px}
-.cmp>div{padding:14px 16px;background:var(–bg)}
-.cmp-h{color:var(–tx3);font-size:10px;letter-spacing:1px;text-transform:uppercase;border-bottom:1px solid rgba(255,255,255,0.05)}
-.cmp-val{color:var(–tx2)}
-.cmp-win{color:var(–green);font-weight:500}
-.cmp-lose{color:var(–red);opacity:.6}
-
-/* Timeline */
+.cmp>div{padding:14px 16px;background:var(--bg)}
+.cmp-h{color:var(--tx3);font-size:10px;letter-spacing:1px;text-transform:uppercase;border-bottom:1px solid rgba(255,255,255,0.05)}
+.cmp-val{color:var(--tx2)}
+.cmp-win{color:var(--green);font-weight:500}
+.cmp-lose{color:var(--red);opacity:.6}
 .tl{margin:32px 0;position:relative;padding-left:32px}
-.tl::before{content:’’;position:absolute;left:8px;top:8px;bottom:8px;width:1px;background:rgba(255,255,255,0.06)}
+.tl::before{content:'';position:absolute;left:8px;top:8px;bottom:8px;width:1px;background:rgba(255,255,255,0.06)}
 .tl-item{position:relative;padding:0 0 32px 0}
-.tl-item::before{content:’’;position:absolute;left:-28px;top:6px;width:9px;height:9px;border-radius:50%;background:var(–bg3);border:1.5px solid var(–tx3)}
-.tl-item.active::before{background:var(–ac);border-color:var(–ac)}
-.tl-date{font-size:11px;color:var(–ac);letter-spacing:1px;margin-bottom:4px}
-.tl-title{font-size:14px;color:var(–tx);font-weight:500;margin-bottom:4px}
-.tl-desc{font-size:12px;color:var(–tx3);line-height:1.6}
-
-/* Risk */
+.tl-item::before{content:'';position:absolute;left:-28px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--bg3);border:1.5px solid var(--tx3)}
+.tl-item.active::before{background:var(--ac);border-color:var(--ac)}
+.tl-date{font-size:11px;color:var(--ac);letter-spacing:1px;margin-bottom:4px}
+.tl-title{font-size:14px;color:var(--tx);font-weight:500;margin-bottom:4px}
+.tl-desc{font-size:12px;color:var(--tx3);line-height:1.6}
 .risk-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin:24px 0}
-.risk{padding:16px 20px;background:var(–bg2)}
-.risk-id{font-size:11px;color:var(–tx3);margin-bottom:4px}
-.risk-title{font-size:13px;color:var(–tx);margin-bottom:4px}
-.risk-bar{height:3px;background:var(–bg3);margin-top:8px;border-radius:1px;overflow:hidden}
+.risk{padding:16px 20px;background:var(--bg2)}
+.risk-id{font-size:11px;color:var(--tx3);margin-bottom:4px}
+.risk-title{font-size:13px;color:var(--tx);margin-bottom:4px}
+.risk-bar{height:3px;background:var(--bg3);margin-top:8px;border-radius:1px;overflow:hidden}
 .risk-fill{height:100%;border-radius:1px}
-.risk-fill.critical{background:var(–red);width:85%}
-.risk-fill.major{background:var(–ac);width:60%}
-.risk-fill.moderate{background:var(–blue);width:35%}
-
-/* Footer */
+.risk-fill.critical{background:var(--red);width:85%}
+.risk-fill.major{background:var(--ac);width:60%}
+.risk-fill.moderate{background:var(--blue);width:35%}
 footer{padding:64px 0;border-top:1px solid rgba(255,255,255,0.04);text-align:center}
-footer p{font-size:11px;color:var(–tx3);letter-spacing:0.5px}
-
+footer p{font-size:11px;color:var(--tx3);letter-spacing:0.5px}
 @keyframes fadeIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── PRISM diagram ── */
+.prism-wrap{margin:40px 0;padding:48px 32px;background:var(–bg2);border:1px solid rgba(255,255,255,0.05);border-radius:2px}
+.prism{display:flex;flex-direction:column;align-items:center;position:relative;max-width:620px;margin:0 auto}
+.p-label{font-size:11px;color:var(–tx3);letter-spacing:1px;text-transform:uppercase}
+.p-arr{width:1px;height:24px;background:rgba(255,255,255,0.10);position:relative;flex-shrink:0}
+.p-arr::after{content:’’;position:absolute;bottom:-1px;left:-3px;border-left:3.5px solid transparent;border-right:3.5px solid transparent;border-top:5px solid rgba(255,255,255,0.10)}
+.p-arr-tag{position:absolute;left:12px;top:2px;font-size:10px;color:var(–tx3);white-space:nowrap}
+.p-box{width:100%;border:1px solid rgba(255,255,255,0.06);border-radius:3px;padding:18px 22px;position:relative;transition:border-color .3s,background .3s}
+.p-box:hover{border-color:rgba(200,164,78,0.18);background:rgba(200,164,78,0.015)}
+.p-box-id{font-size:14px;font-weight:700;color:var(–ac);letter-spacing:0.5px}
+.p-box-name{font-size:11px;color:var(–tx2);margin-bottom:6px}
+.p-box-desc{font-size:11px;color:var(–tx3);line-height:1.55}
+.p-box-size{position:absolute;top:18px;right:22px;font-size:11px;color:var(–ac3);font-variant-numeric:tabular-nums}
+.tkc{width:100%;border:1px solid rgba(200,164,78,0.12);border-radius:3px;padding:20px 22px 22px;position:relative;background:rgba(200,164,78,0.008)}
+.tkc:hover{border-color:rgba(200,164,78,0.25)}
+.tkc-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
+.tkc-head-id{font-size:14px;font-weight:700;color:var(–ac);letter-spacing:0.5px}
+.tkc-head-size{font-size:11px;color:var(–ac3)}
+.tkc-head-name{font-size:11px;color:var(–tx2);margin-bottom:14px}
+.tkc-cells{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-bottom:14px}
+.tkc-cell{border:1px solid rgba(255,255,255,0.04);border-radius:2px;padding:14px 14px;background:var(–bg);transition:border-color .25s}
+.tkc-cell:hover{border-color:rgba(255,255,255,0.10)}
+.tkc-cell-name{font-size:11px;font-weight:600;letter-spacing:0.3px;margin-bottom:3px}
+.tkc-cell-desc{font-size:9.5px;color:var(–tx3);line-height:1.5}
+.tkc-cell-bytes{font-size:9.5px;color:var(–ac3);margin-top:5px}
+.tkc-cell.c-sl .tkc-cell-name{color:var(–green)}
+.tkc-cell.c-bs .tkc-cell-name{color:var(–blue)}
+.tkc-cell.c-rf .tkc-cell-name{color:var(–red)}
+.tkc-eq{text-align:center;font-size:11px;color:var(–tx2);padding:10px 8px;background:var(–bg);border:1px solid rgba(255,255,255,0.03);border-radius:2px;letter-spacing:0.2px}
+/* side arrows */
+.p-side{position:absolute;pointer-events:none}
+.p-side-r{right:-48px;width:36px;border:1px solid rgba(200,164,78,0.10);border-left:none;border-radius:0 4px 4px 0}
+.p-side-r::after{content:’’;position:absolute;top:-1px;left:-1px;border-left:4px solid transparent;border-right:4px solid transparent;border-bottom:5px solid rgba(200,164,78,0.10);transform:translateX(-3px)}
+.p-side-l{left:-48px;width:36px;border:1px solid rgba(58,152,96,0.12);border-right:none;border-radius:4px 0 0 4px}
+.p-side-l::after{content:’’;position:absolute;top:-1px;right:-1px;border-left:4px solid transparent;border-right:4px solid transparent;border-bottom:5px solid rgba(58,152,96,0.12);transform:translateX(3px)}
+.p-side-tag{position:absolute;font-size:8.5px;letter-spacing:1px;color:var(–tx3);white-space:nowrap;writing-mode:vertical-rl;text-orientation:mixed}
+.p-side-r .p-side-tag{right:-14px;top:50%;transform:translateY(-50%) rotate(180deg)}
+.p-side-l .p-side-tag{left:-14px;top:50%;transform:translateY(-50%)}
+.p-output{font-size:12px;color:var(–green);font-weight:500;letter-spacing:0.5px;margin-top:4px}
 
 @media(max-width:640px){
 .stats{grid-template-columns:1fr 1fr}
@@ -119,13 +134,14 @@ footer p{font-size:11px;color:var(–tx3);letter-spacing:0.5px}
 .risk-grid{grid-template-columns:1fr}
 .pipe-step{grid-template-columns:1fr;gap:4px}
 .pipe-size{text-align:left}
+.tkc-cells{grid-template-columns:1fr}
+.p-side-r,.p-side-l{display:none}
 }
 </style>
 
 </head>
 <body>
 <div class="grain"></div>
-
 <div class="container">
 
 <!-- ═══════════════════ HERO ═══════════════════ -->
@@ -141,7 +157,6 @@ footer p{font-size:11px;color:var(–tx3);letter-spacing:0.5px}
 <section>
 <h2>By the <span>numbers</span></h2>
 <div class="section-sub">Core metrics at a glance</div>
-
 <div class="stats">
 <div class="stat"><div class="stat-val">3.4 GB</div><div class="stat-label">Static model size (4-bit)</div></div>
 <div class="stat"><div class="stat-val">≤ 6 GB</div><div class="stat-label">Total runtime memory</div></div>
@@ -157,7 +172,6 @@ footer p{font-size:11px;color:var(–tx3);letter-spacing:0.5px}
 <section>
 <h2>Design <span>axioms</span></h2>
 <div class="section-sub">Four pillars that reject LLM, ALEPH, and KAGUYA assumptions</div>
-
 <div class="axioms">
 <div class="axiom"><div class="axiom-n">I</div><div class="axiom-body"><div class="axiom-title">Knowledge == Executable Programs</div><div class="axiom-desc">Not parameters (LLM), not symbolic triples (ALEPH), not continuous fields (KAGUYA). Knowledge is small reusable programs × argument bindings.</div></div></div>
 <div class="axiom"><div class="axiom-n">II</div><div class="axiom-body"><div class="axiom-title">Reasoning == Program Composition</div><div class="axiom-desc">Not retrieval, not ODE trajectories. Composing schema outputs into new inference chains — explicitly structured, auditable.</div></div></div>
@@ -166,51 +180,93 @@ footer p{font-size:11px;color:var(–tx3);letter-spacing:0.5px}
 </div>
 </section>
 
-<!-- ═══════════════════ ARCHITECTURE ═══════════════════ -->
+<!-- ═══════════════════ ARCHITECTURE (HTML/CSS diagram) ═══════════════════ -->
 
 <section>
 <h2><span>PRISM</span> architecture</h2>
 <div class="section-sub">Programmatic Reasoning via Indexed Schema Manifolds</div>
 
-<div class="arch"><pre>
-<span class="cm">Input tokens [x₁, x₂, ..., xₙ]</span>
-       │
-       ▼
-┌──────────────────────────────────────────────┐
-│  <span class="hl">SSE</span>  Schema-aware Sequence Encoder          │
-│  Mamba-2 SSM + Schema Detector    <span class="cm">~200 MB</span>  │
-│  Output: σ = schema call signatures          │
-└──────────────┬───────────────────────────────┘
-               │ σ
-               ▼
-┌──────────────────────────────────────────────┐
-│  <span class="hl">TKC</span>  Tensor Knowledge Core        <span class="cm">~2,500 MB</span> │
-│                                              │
-│  ┌──────────┐ ┌────────┐ ┌──────────┐       │
-│  │<span class="gr">Schema Lib</span>│ │<span class="bl">Binding </span>│ │<span class="rd">Residual </span>│       │
-│  │8192 TT   │ │Store   │ │Field     │       │
-│  │programs  │ │500K ent│ │implicit  │       │
-│  │<span class="cm">~1.6 GB</span>   │ │<span class="cm">~500 MB</span> │ │<span class="cm">~400 MB</span>  │       │
-│  └────┬─────┘ └───┬────┘ └────┬─────┘       │
-│       └───────────┴───────────┘              │
-│  k = Schema_j(BS.lookup(args)) + α·RF(ctx)  │
-└──────────────┬───────────────────────────────┘
-               │ k                        ▲
-               ▼                          │ <span class="cm">re-query</span>
-┌──────────────────────────────────────┐  │
-│  <span class="hl">PCE</span>  Program Composition Engine     │──┘
-│  600M shared weights × 2-48 steps   │
-│  Adaptive depth (PonderNet) <span class="cm">~300 MB</span> │
-└──────────────┬───────────────────────┘
-               │ r                        ▲
-               ▼                          │ <span class="cm">dynamic knowledge</span>
-┌──────────────────────────────────────┐  │
-│  <span class="hl">AGH</span>  Autoregressive Gen Head       │──┘
-│  800M decoder + TKC channel <span class="cm">~400 MB</span> │
-└──────────────┬───────────────────────┘
-               │
-          <span class="gr">Output tokens</span>
-</pre></div>
+<div class="prism-wrap">
+<div class="prism">
+
+<!-- Input -->
+
+<div class="p-label">Input tokens [x₁, x₂, ..., xₙ]</div>
+<div class="p-arr"></div>
+
+<!-- SSE -->
+
+<div class="p-box">
+<div class="p-box-id">SSE</div>
+<div class="p-box-name">Schema-aware Sequence Encoder</div>
+<div class="p-box-desc">Mamba-2 SSM + hierarchical schema detector. Compresses input sequence into schema call signatures σ in O(n) time.</div>
+<div class="p-box-size">~200 MB · ~400M</div>
+</div>
+
+<div class="p-arr"><span class="p-arr-tag">σ &nbsp;schema call signatures</span></div>
+
+<!-- TKC -->
+
+<div class="tkc">
+<div class="tkc-head">
+<div class="tkc-head-id">TKC</div>
+<div class="tkc-head-size">~2,500 MB</div>
+</div>
+<div class="tkc-head-name">Tensor Knowledge Core</div>
+
+<div class="tkc-cells">
+<div class="tkc-cell c-sl">
+<div class="tkc-cell-name">Schema Library</div>
+<div class="tkc-cell-desc">8,192 executable TT programs. Each schema: tensor contraction over learned cores + GELU nonlinearity.</div>
+<div class="tkc-cell-bytes">~1,600 MB</div>
+</div>
+<div class="tkc-cell c-bs">
+<div class="tkc-cell-name">Binding Store</div>
+<div class="tkc-cell-desc">Entity → vector. 500K learned embeddings with O(1) hash index. New entities added at runtime.</div>
+<div class="tkc-cell-bytes">~500 MB</div>
+</div>
+<div class="tkc-cell c-rf">
+<div class="tkc-cell-name">Residual Field</div>
+<div class="tkc-cell-desc">Implicit knowledge correction. Small MLP + 256-region LoRA bank for nuance, tone, common sense.</div>
+<div class="tkc-cell-bytes">~400 MB</div>
+</div>
+</div>
+
+<div class="tkc-eq">k = Schema_j( BS.lookup(args) ) + α · RF(context)</div>
+</div>
+
+<div class="p-arr"><span class="p-arr-tag">k &nbsp;knowledge vectors</span></div>
+
+<!-- PCE -->
+
+<div class="p-box" style="overflow:visible">
+<div class="p-box-id">PCE</div>
+<div class="p-box-name">Program Composition Engine</div>
+<div class="p-box-desc">600M weight-shared Transformer × 2–48 adaptive steps via PonderNet halt. Composes schema outputs into multi-hop reasoning chains. Re-queries TKC mid-reasoning when knowledge gaps detected.</div>
+<div class="p-box-size">~300 MB · ~600M</div>
+<div class="p-side p-side-r" style="height:200px;top:-224px"><span class="p-side-tag">re-query</span></div>
+</div>
+
+<div class="p-arr"><span class="p-arr-tag">r &nbsp;reasoning result</span></div>
+
+<!-- AGH -->
+
+<div class="p-box" style="overflow:visible">
+<div class="p-box-id">AGH</div>
+<div class="p-box-name">Autoregressive Generation Head</div>
+<div class="p-box-desc">800M decoder, 24 layers. Cross-attention on reasoning result r. Gated dynamic TKC channel for mid-generation knowledge access — the generation stays grounded in live knowledge.</div>
+<div class="p-box-size">~400 MB · ~800M</div>
+<div class="p-side p-side-l" style="height:148px;top:-172px"><span class="p-side-tag">dynamic knowledge</span></div>
+</div>
+
+<div class="p-arr"></div>
+
+<!-- Output -->
+
+<div class="p-output">Output tokens</div>
+
+</div>
+</div>
 
 <h3>Component breakdown</h3>
 <table>
@@ -232,7 +288,6 @@ footer p{font-size:11px;color:var(–tx3);letter-spacing:0.5px}
 <section>
 <h2>The <span>core</span> insight</h2>
 <div class="section-sub">Why schemas compress knowledge 10,000× better than weights</div>
-
 <div class="arch"><pre>
 <span class="rd">LLM approach:</span>
   "Tokyo → Japan" is pattern A in FFN weights
@@ -260,10 +315,8 @@ execute_schema(“entity_attribute”, [v_Berlin, v_country])  → v_Germany
 <section>
 <h2>Four-way <span>comparison</span></h2>
 <div class="section-sub">LLM vs ALEPH vs KAGUYA vs URD</div>
-
 <div class="cmp">
 <div class="cmp-h"></div><div class="cmp-h">LLM (1T)</div><div class="cmp-h">ALEPH</div><div class="cmp-h" style="color:var(--ac)">URD</div>
-
 <div class="cmp-h">Knowledge repr.</div><div class="cmp-val">Dense weights</div><div class="cmp-val">VSA triples</div><div class="cmp-win">TT schemas</div>
 <div class="cmp-h">Common sense</div><div class="cmp-val">FFN implicit</div><div class="cmp-lose">✗ impossible</div><div class="cmp-win">RF + schema</div>
 <div class="cmp-h">Schema reuse</div><div class="cmp-lose">✗ redundant</div><div class="cmp-val">△ VSA struct</div><div class="cmp-win">◎ explicit</div>
@@ -280,7 +333,6 @@ execute_schema(“entity_attribute”, [v_Berlin, v_country])  → v_Germany
 <section>
 <h2>Training <span>paradigm</span></h2>
 <div class="section-sub">Structure discovery, not distillation</div>
-
 <div class="pipeline">
 <div class="pipe-step"><div class="pipe-name">Stage 1</div><div class="pipe-desc">Schema Discovery — cluster teacher FFN activations → TT core init</div><div class="pipe-size">~800 H100d</div></div>
 <div class="pipe-arrow">↓</div>
@@ -290,7 +342,6 @@ execute_schema(“entity_attribute”, [v_Berlin, v_country])  → v_Germany
 <div class="pipe-arrow">↓</div>
 <div class="pipe-step"><div class="pipe-name">Stage 4</div><div class="pipe-desc">Alignment — RLHF / Constitutional AI</div><div class="pipe-size">~200 H100d</div></div>
 </div>
-
 <div class="stats" style="grid-template-columns:repeat(3,1fr)">
 <div class="stat"><div class="stat-val">~2,000</div><div class="stat-label">Total H100-days</div></div>
 <div class="stat"><div class="stat-val">~$6M</div><div class="stat-label">Estimated training cost</div></div>
@@ -303,7 +354,6 @@ execute_schema(“entity_attribute”, [v_Berlin, v_country])  → v_Germany
 <section>
 <h2>Validation <span>status</span></h2>
 <div class="section-sub">Ω-series experiments — Victus 16 (RTX 4070 Laptop 8GB)</div>
-
 <div class="pipeline">
 <div class="pipe-step" style="border-left-color:var(--ac)"><div class="pipe-name" style="color:var(--ac)">Ω-02a</div><div class="pipe-desc">TT-SVD basics — low-rank matrix decomposition</div><div class="pipe-size" style="color:var(--green)">✓ PASS</div></div>
 <div class="pipe-arrow">↓</div>
@@ -315,7 +365,6 @@ execute_schema(“entity_attribute”, [v_Berlin, v_country])  → v_Germany
 <div class="pipe-arrow">↓</div>
 <div class="pipe-step" style="border-left-color:var(--bg3)"><div class="pipe-name">Integration</div><div class="pipe-desc">Mini-URD: 32 schemas × 500 entities × minimal PCE</div><div class="pipe-size" style="color:var(--tx3)">—</div></div>
 </div>
-
 <h3>Success criteria</h3>
 <table>
 <tr><th>Test</th><th>Condition</th><th>Meaning</th></tr>
@@ -330,7 +379,6 @@ execute_schema(“entity_attribute”, [v_Berlin, v_country])  → v_Germany
 <section>
 <h2>Open <span>problems</span></h2>
 <div class="section-sub">Ranked by severity</div>
-
 <div class="risk-grid">
 <div class="risk"><div class="risk-id">Ω-01 — CRITICAL</div><div class="risk-title">Schema discovery quality</div><div class="risk-bar"><div class="risk-fill critical"></div></div></div>
 <div class="risk"><div class="risk-id">Ω-02 — CRITICAL</div><div class="risk-title">TT decomposition expressiveness</div><div class="risk-bar"><div class="risk-fill critical"></div></div></div>
@@ -346,12 +394,10 @@ execute_schema(“entity_attribute”, [v_Berlin, v_country])  → v_Germany
 <section>
 <h2>Market <span>impact</span></h2>
 <div class="section-sub">If URD works as designed</div>
-
 <div class="stats" style="grid-template-columns:repeat(2,1fr)">
 <div class="stat"><div class="stat-val" style="color:var(--red)">-$180-400B</div><div class="stat-label">Cloud inference market disrupted /yr by 2030</div></div>
 <div class="stat"><div class="stat-val" style="color:var(--green)">+$50-200B</div><div class="stat-label">On-device AI market created /yr by 2030</div></div>
 </div>
-
 <h3>Acquisition valuation range</h3>
 <table>
 <tr><th>Scenario</th><th style="text-align:right">Range</th><th>Condition</th></tr>
@@ -359,7 +405,6 @@ execute_schema(“entity_attribute”, [v_Berlin, v_country])  → v_Germany
 <tr><td style="color:var(--ac)">Base case</td><td class="num" style="color:var(--ac)">$15-20B</td><td>URD works, multiple bidders</td></tr>
 <tr><td>Bull case</td><td class="num">$20-40B</td><td>Bidding war (Apple vs Google vs NVIDIA)</td></tr>
 </table>
-
 <h3>Top potential acquirers</h3>
 <table>
 <tr><th>Buyer</th><th>Motivation</th><th style="text-align:right">Willingness</th></tr>
@@ -376,7 +421,6 @@ execute_schema(“entity_attribute”, [v_Berlin, v_country])  → v_Germany
 <section>
 <h2>Projected <span>timeline</span></h2>
 <div class="section-sub">Fastest realistic path</div>
-
 <div class="tl">
 <div class="tl-item active"><div class="tl-date">2026 Q1</div><div class="tl-title">Ω-02 / Ω-01 validation</div><div class="tl-desc">Victus 16, $0 compute cost. TT decomposition + schema discovery experiments.</div></div>
 <div class="tl-item"><div class="tl-date">2026 Q2</div><div class="tl-title">arxiv paper + Mini-URD prototype</div><div class="tl-desc">"TT Decomposition of LLM FFN Layers" → Twitter/HF explosion → consulting pipeline.</div></div>
@@ -392,7 +436,6 @@ execute_schema(“entity_attribute”, [v_Berlin, v_country])  → v_Germany
 <section>
 <h2>Intellectual <span>lineage</span></h2>
 <div class="section-sub">Standing on the shoulders of</div>
-
 <div class="arch"><pre>
 Oseledets (2011)           Tensor-Train Decomposition
 Stoudenmire & Schwab (2016)  Supervised Learning with Tensor Networks
